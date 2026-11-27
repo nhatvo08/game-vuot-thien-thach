@@ -1,0 +1,6 @@
+{
+  "name": "Astral Drift — Vượt Bão Thiên Thạch 3D",
+  "description": "Game 3D endless runner điều khiển phi thuyền né thiên thạch trong vũ trụ bằng Three.js và WebGL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
